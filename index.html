@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Vinx</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">Vinx</div>
+
+        <nav>
+            <a href="#produtos">Produtos</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="img/videos/canecas.canva.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1>Descubra a Arte da Personalização</h1>
+            <p>Canecas únicas que refletem seu estilo.</p>
+
+            <button class="btn-primary" id="btnWhatsapp">
+                Quero criar minha caneca
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- SCRIPT WHATSAPP -->
+    <script>
+        document.getElementById("btnWhatsapp").addEventListener("click", function () {
+            const numero = "554788011074";
+            const mensagem = "Olá, quero criar minha caneca personalizada!";
+            const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+            window.open(url, "_blank");
+        });
+    </script>
+
+
+<section class="sobre-hero">
+  <div class="sobre-container">
+    <h1>Sobre a Vinx</h1>
+    <p>
+      Transformamos ideias em canecas exclusivas que contam histórias 
+      e refletem personalidade.
+    </p>
+  </div>
+</section>
+
+<section class="sobre-conteudo">
+  <div class="sobre-container">
+    <h2>Nossa História</h2>
+
+    <div class="sobre-grid">
+      <div class="sobre-card">
+        <h3>Origem</h3>
+        <p>
+          A Vinx nasceu com o propósito de unir criatividade e 
+          personalização, criando produtos únicos para cada cliente.
+        </p>
+      </div>
+
+      <div class="sobre-card">
+        <h3>Missão</h3>
+        <p>
+          Oferecer experiências através de produtos personalizados 
+          que despertam emoções e expressam identidade.
+        </p>
+      </div>
+
+      <div class="sobre-card">
+        <h3>Visão</h3>
+        <p>
+          Ser referência em personalização criativa no Brasil, 
+          elevando o conceito de produtos exclusivos.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sobre-diferenciais">
+  <div class="sobre-container">
+    <h2>Por que escolher a Vinx?</h2>
+
+    <div class="sobre-grid">
+      <div class="sobre-card">
+        <h3>Qualidade Premium</h3>
+        <p>
+          Utilizamos materiais de alta qualidade para garantir 
+          durabilidade e acabamento impecável.
+        </p>
+      </div>
+
+      <div class="sobre-card">
+        <h3>Personalização Total</h3>
+        <p>
+          Cada detalhe é pensado para refletir sua identidade e estilo.
+        </p>
+      </div>
+
+      <div class="sobre-card">
+        <h3>Entrega Rápida</h3>
+        <p>
+          Produção eficiente para que você receba seu produto 
+          no menor tempo possível.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- PRODUTOS -->
+    <section id="produtos" class="produtos">
+
+        <h2>Nossos Produtos</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="img/videos/BBB.avif" alt="">
+                <h3>Modelos prontos</h3>
+                <p>R$ 29,90</p>
+                <a 
+  href="https://wa.me/5511999999999?text=Olá,%20tenho%20interesse%20nos%20modelos%20prontos."
+  target="_blank"
+  class="btn-secondary">
+  Verificar modelos
+</a>
+   
+            </div>
+
+            <div class="card">
+                <img src="img/videos/AAA.avif" alt="">
+                <h3>Caneca Personalizada</h3>
+                <p>R$ 49,90</p>
+                <a 
+  href="https://wa.me/5511999999999?text=Olá,%20quero%20fazer%20uma%20caneca%20personalizada."
+  target="_blank"
+  class="btn-secondary">
+  Comprar
+</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+</body>
+</html>
